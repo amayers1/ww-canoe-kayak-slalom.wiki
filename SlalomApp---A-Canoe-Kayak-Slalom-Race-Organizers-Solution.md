@@ -7,7 +7,7 @@ Most Importantly, I would like to acknowledge the incredibly valuable support of
 * Chris Hipgrave
 * Zuzana Montagne
 * Michael Montagne
-* All the great race volunteers 
+* All our great race volunteers 
 
 * The U.S. National Whitewater Center (USNWC)
 
