@@ -3,6 +3,12 @@ Welcome to the ww-canoe-kayak-slalom wiki!
 I would like to acknowledge the incredibly valuable support of:
 * Fergus Coffee 
 * Scott Shipley
+* Lee Liebfarth
+* Chris Hipgrave
+* Zuzana Montagne
+* Michael Montagne
+* All the great race volunteers 
+
 * The U.S. National Whitewater Center (USNWC)
 
 Projects like this only exist because of external support. Many thanks to those who have supported this project. 
