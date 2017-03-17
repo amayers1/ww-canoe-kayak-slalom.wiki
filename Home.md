@@ -4,11 +4,11 @@ Proud to support JProfiler - http://www.ej-technologies.com/products/jprofiler/o
 ![JProfiler](https://www.ej-technologies.com/images/product_banners/jprofiler_small.png)  JProfiler allows programmers to find performance bottlenecks, RAM allocation problems and much more.
 
 
-WW Slalom is an Application Suite for timing, scoring, registration and results scoreboarding of whitewater canoe/kayak slalom racing.
+WW Slalom is an Application Suite for timing, scoring, registration and results scoreboarding (HTML and native) of whitewater canoe/kayak slalom racing.
 
 # A Canoe/Kayak Slalom Race Organizers App
 
-Timing - includes support for Tag Heuer, Alge, and Microgate timing devices
+Timing Hardware supported - Tag Heuer, Alge, and Microgate timing devices
 Scoring
 Registration
 Real Time Results
