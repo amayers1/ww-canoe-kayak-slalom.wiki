@@ -70,21 +70,23 @@ You can help by supporting us by dropping an email to : paddle@tcgsport.com
 
 ### Features
 
-Simple User interface - Dynamic and Context Sensitive
-Integration of electronic timing equipment - Tag Heuer CP520/540
-Realtime results
-Automatic configuration for timing equipment hardware interface
-Output to spectator / competitor scoreboard
-Manual backup or primary timing for up to 3 racers on course simultaneously
-Start list import
-Selectable reruns
-Internationalization - National Language Support
-Section Judging input from multiple remote stations or a single station
-Configuration of all race parameters
-Judging Sections
-Indication of upstream gates
-ICF Penalty diagrams and codes
-Sample Screen Shots
+* Simple User interface - Dynamic and Context Sensitive
+* Integration of electronic timing equipment - Tag Heuer CP520/540, ALE Timy, Microgate (get model from Fergus)
+* Realtime results
+
+*8Automatic configuration for timing equipment hardware interface
+* Output to spectator / competitor scoreboard
+* Manual backup or primary timing for up to 3 racers on course simultaneously
+* Start list import
+* Selectable reruns
+* Manual time edit/adjustment
+* Internationalization - National Language Support
+* Section Judging input from multiple remote stations or a single station
+*Configuration of all race parameters
+* Judging Sections
+* Visual indication of upstream gates
+* ICF Penalty diagrams and codes
+* Sample Screen Shots
 
 ### Race Configuration
 
@@ -110,10 +112,11 @@ Finish Line handles 3 racers simultaneously on the course and has 2 controls for
 
 ### Status Bar shows :
 
-IP address of the computer/device
-Which run number is currently taking place
-Indicators for Section Judging stations that are currently communicating via the network
-An indicator for electronic timing equipment status (Tag Heuer CP 5xx series is currently supported)
+* IP address of the computer/device
+* Which run number is currently taking place
+* Indicators for Section Judging stations that are currently communicating via the network
+* An indicator for electronic timing equipment status 
+
 http://tcay.com/SlalomApp/SlalomAppTimingScreenPickList.png
 
 ### Screen shot from Timing Screen - Pick List for Entry to be placed in start block
