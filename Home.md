@@ -8,7 +8,7 @@ WW Slalom is an Application Suite for timing, scoring, registration and results 
 
 # A Canoe/Kayak Slalom Race Organizers App
 
-Timing - includes support for Tag Heuer timing devices
+Timing - includes support for Tag Heuer, Alge, and Microgate timing devices
 Scoring
 Registration
 Real Time Results
@@ -23,19 +23,19 @@ For more information, downloads, and screen samples go to website.
 
 This application is designed to simplify the Race Organizers and Volunteers job of running a race. It has simple features for use in Division 3/4 racing, and more advanced features for Division 2 through Premier Division racing.
 
-Releases
+### Releases
 
 Currently BETA release code is available here:
 
-Downloads (links no longer exist due to Google pulling support for Google Code)
+### Downloads (links no longer exist due to Google pulling support for Google Code)
 
-Minimum Requirements
+### Minimum Requirements
 
 A computer - PC - Windows XP or better, Mac - OS X 10.5 or better, or any Linux
 Java 1.6 JVM or better
 To check if Java is already installed, go to a command line and type 'java -version'. If you get a response and the version is at least 1.6, then you meet the java requirement. Otherwise you can download java from Oracle here Java version 6 Java Runtime Environment
 
-Installation (TDB - due to Google pulling support for Google Code)
+### Installation (TDB - due to Google pulling support for Google Code)
 
 
 Click on the download link under Releases at the top of the page
@@ -44,7 +44,8 @@ Right click on the Current Stable Release link and select Download from the prop
 Download the SlalomApp.jar and all .cmd (Windows) or .command (Mac/Linux) files
 You may move and rename the folder where ever you like
 Installation is complete
-Running the Applications
+
+### Running the Applications
 
 There is a Demo mode that runs a simulated race, this may be the easiest way to see how the system works. Under Windows run the RaceSimulation.cmd file and under Linux or Mac OS X run RaceSimulation.command. The Demo race will runs itself with a variety of windows open, and you will still be able to use the controls manually. You make interact and use any of the controls while the demo mode race is running.
 
@@ -58,13 +59,13 @@ To run a section judging stand alone application, use the SectionJudge.command (
 
 java -cp SlalomApp.jar com.tcay.slalom.UI.client.SectionJudgeClient
 
-Support
+### Support
 
-We will do our best to support you at: Support You
+We will do our best to support you, give us a call : 01 919 724-8902, Teton Cay Group
 
-You can help by supporting us here: Support US
+You can help by supporting us by dropping an email to : paddle@tcgsport.com
 
-Features
+### Features
 
 Simple User interface - Dynamic and Context Sensitive
 Integration of electronic timing equipment - Tag Heuer CP520/540
@@ -82,7 +83,7 @@ Indication of upstream gates
 ICF Penalty diagrams and codes
 Sample Screen Shots
 
-Race Configuration
+### Race Configuration
 
 http://tcay.com/SlalomApp/SlalomAppConfigurationScreen.png
 
@@ -90,13 +91,13 @@ The Race Configuration screen has typical information about a race, Name, Date, 
 
 Advanced Options are those used either for demo purposes or for top tier races. They are described with tool tips popups when the user hovers over the control.
 
-Screen shot Race Configuration Screen
+### Screen shot Race Configuration Screen
 
-Timing
+### Timing
 
 http://tcay.com/SlalomApp/SlalomAppTimingScreen.png
 
-Screen shot from Timing Screen
+### Screen shot from Timing Screen
 
 The timing screen is divided into 3 sections plus a status bar at the bottom: * Start List - which has a picklist of all the entries that have not yet started the run. The first boat on the start list that has not yet started is automatically promoted to the Starting Block. This can be overridden by choosing from the Pick List Combo Box and pressing the Select Racer button
 
@@ -104,7 +105,7 @@ Starting Block has only 2 controls, Start button that starts the clock for the r
 
 Finish Line handles 3 racers simultaneously on the course and has 2 controls for each boat that has not yet crossed the finish, Finish which stops the clock for that associated boat, and DNF indicating the boat Did Not Finish. These buttons do not show for a boat once they have finished or DNF.ed.
 
-Status Bar shows :
+### Status Bar shows :
 
 IP address of the computer/device
 Which run number is currently taking place
@@ -112,15 +113,15 @@ Indicators for Section Judging stations that are currently communicating via the
 An indicator for electronic timing equipment status (Tag Heuer CP 5xx series is currently supported)
 http://tcay.com/SlalomApp/SlalomAppTimingScreenPickList.png
 
-Screen shot from Timing Screen - Pick List for Entry to be placed in start block
+### Screen shot from Timing Screen - Pick List for Entry to be placed in start block
 
 Normally the Starting block is automatically propagated from the race's start list once a racer in the starting block starts. This picklist allows for starting racers out of order without DNSing them. This is useful in Division 3 and 4 races where it is not critical if racers start in order.
 
-Gate Judging
+### Gate Judging
 
 http://tcay.com/SlalomApp/SlalomAppSectionJudging.png
 
-Screen shot from Section Judging Screen
+### Screen shot from Section Judging Screen
 
 Section Judge screen is designed to be used on-station at the section, but can also be used from a central Race Control station. In the latter case each section can have a window to allow selecting of penalties as they are called in (sometime out of sequence), or all sections can be scored at once in a single window. The former method makes it easier to track when all gates have scored for a boat.
 
@@ -132,13 +133,13 @@ Screen shot from Section Judging Screen Boat Selection Pick List
 
 The picklist shows Boats that have already been scored from the section with a red background, and those that remain to be scored with a green background. The boat selection list will default to the first boat in the section that has not been scored.
 
-ICF Missed Gate Codes
+### ICF Missed Gate Codes
 
 http://tcay.com/SlalomApp/SlalomAppICFMissedGateCodes.png
 
 Screen shot from Section Judging ICF Missed Gate codes
 
-Demo Mode
+### Demo Mode
 
 http://tcay.com/SlalomApp/SlalomAppDemoRaceDesktop.png
 
@@ -148,7 +149,7 @@ http://tcay.com/SlalomApp/SlalomAppOnXPunderOSX.png
 
 A Demo Mode Race running under MS Windows (in VirtualBox on MacBook Air)
 
-Internationalization
+### Internationalization
 
 http://tcay.com/SlalomApp/SlalomAppConfigurationi18n.png
 
