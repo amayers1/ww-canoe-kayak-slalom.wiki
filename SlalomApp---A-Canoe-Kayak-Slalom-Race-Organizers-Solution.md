@@ -1,6 +1,6 @@
-Welcome to the ww-canoe-kayak-slalom wiki!
+### Welcome to the ww-canoe-kayak-slalom wiki!
 
-Most Importantly, I would like to acknowledge the incredibly valuable support of:
+First and most importantly, I would like to acknowledge the valuable support of:
 * Fergus Coffee 
 * Scott Shipley
 * Lee Liebfarth
@@ -8,8 +8,8 @@ Most Importantly, I would like to acknowledge the incredibly valuable support of
 * Zuzana Montagne
 * Michael Montagne
 * All our great race volunteers 
-
 * The U.S. National Whitewater Center (USNWC)
+* Nantahala Racing Club (NRC)
 
 Projects like this only exist because of external support. Many thanks to those who have supported this project. 
 
