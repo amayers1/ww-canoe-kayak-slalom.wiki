@@ -6,7 +6,7 @@ Proud to support JProfiler - http://www.ej-technologies.com/products/jprofiler/o
 
 WW Slalom is an Application Suite for timing, scoring, registration and results scoreboarding of whitewater canoe/kayak slalom racing.
 
-A Canoe/Kayak Slalom Race Organizers App
+# A Canoe/Kayak Slalom Race Organizers App
 
 Timing - includes support for Tag Heuer timing devices
 Scoring
@@ -19,7 +19,7 @@ For more information, downloads, and screen samples go to website.
 
 
 
-Whitewater Canoe Kayak Slalom Application
+# Whitewater Canoe Kayak Slalom Application
 
 This application is designed to simplify the Race Organizers and Volunteers job of running a race. It has simple features for use in Division 3/4 racing, and more advanced features for Division 2 through Premier Division racing.
 
@@ -27,15 +27,16 @@ Releases
 
 Currently BETA release code is available here:
 
-Downloads
+Downloads (links no longer exist due to Google pulling support for Google Code)
 
-Requirements
+Minimum Requirements
 
-PC - Windows XP or better, Mac - OS X 10.5 or better, or any Linux
+A computer - PC - Windows XP or better, Mac - OS X 10.5 or better, or any Linux
 Java 1.6 JVM or better
 To check if Java is already installed, go to a command line and type 'java -version'. If you get a response and the version is at least 1.6, then you meet the java requirement. Otherwise you can download java from Oracle here Java version 6 Java Runtime Environment
 
-Installation
+Installation (TDB - due to Google pulling support for Google Code)
+
 
 Click on the download link under Releases at the top of the page
 Click on the link that says Downloads for Slalom App
