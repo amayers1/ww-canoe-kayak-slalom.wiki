@@ -1,5 +1,11 @@
 Welcome to the ww-canoe-kayak-slalom wiki!
 
+I would like to acknowledge the incredibly valuable support of:
+* Fergus Coffee 
+* Scott Shipley
+* The U.S. National Whitewater Center (USNWC).  
+Projects like this only exist because of external support. Many thanks to those who have supported this project. 
+
 Proud to support JProfiler - http://www.ej-technologies.com/products/jprofiler/overview.html
 ![JProfiler](https://www.ej-technologies.com/images/product_banners/jprofiler_small.png)  JProfiler allows programmers to find performance bottlenecks, RAM allocation problems and much more.
 
