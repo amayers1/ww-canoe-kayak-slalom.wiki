@@ -3,7 +3,8 @@ Welcome to the ww-canoe-kayak-slalom wiki!
 I would like to acknowledge the incredibly valuable support of:
 * Fergus Coffee 
 * Scott Shipley
-* The U.S. National Whitewater Center (USNWC).  
+* The U.S. National Whitewater Center (USNWC)
+
 Projects like this only exist because of external support. Many thanks to those who have supported this project. 
 
 Proud to support JProfiler - http://www.ej-technologies.com/products/jprofiler/overview.html
@@ -12,7 +13,7 @@ Proud to support JProfiler - http://www.ej-technologies.com/products/jprofiler/o
 
 WW Slalom is an Application Suite for timing, scoring, registration and results scoreboarding (HTML and native) of whitewater canoe/kayak slalom racing.
 
-# A Canoe/Kayak Slalom Race Organizers App
+# A Canoe/Kayak Slalom Race Organizers Solution
 
 Timing Hardware supported - Tag Heuer, Alge, and Microgate timing devices
 Scoring
