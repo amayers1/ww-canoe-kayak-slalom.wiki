@@ -1,7 +1,7 @@
 Welcome to the ww-canoe-kayak-slalom wiki!
 
 Proud to support JProfiler - http://www.ej-technologies.com/products/jprofiler/overview.html
-![JProfiler](https://www.ej-technologies.com/images/product_banners/jprofiler_small.png)
+![JProfiler](https://www.ej-technologies.com/images/product_banners/jprofiler_small.png)  JProfiler allows programmers to find performance bottlenecks, RAM allocation problems and much more.
 
 
 WW Slalom is an Application Suite for timing, scoring, registration and results scoreboarding of whitewater canoe/kayak slalom racing.
