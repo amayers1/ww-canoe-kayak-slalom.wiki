@@ -153,7 +153,7 @@ A Demo Mode Race running under MS Windows (in VirtualBox on MacBook Air)
 
 ### Internationalization
 
-SlalomApp is enabled for international use, sample screen is here "
+SlalomApp is enabled for international use with NLS (National Language Support), sample screen is here:
 
 http://tcay.com/SlalomApp/SlalomAppConfigurationi18n.png
 
