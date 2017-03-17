@@ -1,6 +1,6 @@
 Welcome to the ww-canoe-kayak-slalom wiki!
 
-I would like to acknowledge the incredibly valuable support of:
+Most Importantly, I would like to acknowledge the incredibly valuable support of:
 * Fergus Coffee 
 * Scott Shipley
 * Lee Liebfarth
