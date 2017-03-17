@@ -87,7 +87,7 @@ You can help by supporting us by dropping an email to : paddle@tcgsport.com
 * Integration of electronic timing equipment - Tag Heuer CP520/540, ALE Timy, Microgate (get model from Fergus)
 * Realtime results
 
-*8Automatic configuration for timing equipment hardware interface
+* Automatic configuration for timing equipment hardware interface
 * Output to spectator / competitor scoreboard
 * Manual backup or primary timing for up to 3 racers on course simultaneously
 * Start list import
@@ -95,7 +95,7 @@ You can help by supporting us by dropping an email to : paddle@tcgsport.com
 * Manual time edit/adjustment
 * Internationalization - National Language Support
 * Section Judging input from multiple remote stations or a single station
-*Configuration of all race parameters
+* Configurable race parameters
 * Judging Sections
 * Visual indication of upstream gates
 * ICF Penalty diagrams and codes
