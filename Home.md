@@ -35,7 +35,7 @@ Currently BETA release code is available here:
 
 * A computer - PC - Windows XP or better, Mac - OS X 10.5 or better, or any Linux
 * Java 1.6 JVM or better
-To check if Java is already installed, go to a command line and type 'java -version'. If you get a response and the version is at least 1.6, then you meet the java requirement. Otherwise you can download java from Oracle here Java version 6 Java Runtime Environment
+> To check if Java is already installed, go to a command line and type 'java -version'. If you get a response and the version is at least 1.6, then you meet the java requirement. Otherwise you can download java from Oracle here Java version 6 Java Runtime Environment
 
 ### Installation 
 (TBD - due to Google pulling support for Google Code)
