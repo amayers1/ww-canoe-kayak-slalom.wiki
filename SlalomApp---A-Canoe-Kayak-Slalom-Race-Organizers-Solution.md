@@ -144,6 +144,7 @@ Finish Line handles 3 racers simultaneously on the course and has 2 controls for
 * An indicator for electronic timing equipment status 
 * A green LED that indicates when the Start Photo Eye has been triggered
 * A red LED that indicates when the Finish Photo Eye has been triggered
+* A blacked out LED that indicates the corresponding Eye has been disabled
 * Clicking on the Start or Finish LED toggles enabling/disabling the input from the respective Eye.
 * Clicking on the Icon for the timing box will present a list of start and finish impulses from the Photo Eyes
 
