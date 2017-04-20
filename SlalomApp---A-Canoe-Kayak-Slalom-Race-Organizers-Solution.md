@@ -130,13 +130,14 @@ Starting Block has only 2 controls, Start button that starts the clock for the r
 
 Finish Line handles 3 racers simultaneously on the course and has 2 controls for each boat that has not yet crossed the finish, Finish which stops the clock for that associated boat, and DNF indicating the boat Did Not Finish. These buttons do not show for a boat once they have finished or DNF.ed.
 
+
+### Status Bar :
+
 ![](http://tcgsport.com/SlalomApp/screenImages/StartEyeTriggered.png)
 
 ![](http://tcgsport.com/SlalomApp/screenImages/FinishEyeTriggered.png)
 
 ![](http://tcgsport.com/SlalomApp/screenImages/FinishEyeDisabled.png)
-
-### Status Bar shows :
 
 * IP address of the computer/device
 * Which run number is currently taking place
