@@ -7,6 +7,10 @@ First and most importantly, I would like to acknowledge the valuable support of:
 * Chris Hipgrave
 * Zuzana Montagne
 * Michael Montagne
+* Todd Kaderabek
+* Katie Dennis
+* Matt Brandon
+* Todd Bolyard
 * All our great race volunteers 
 * The U.S. National Whitewater Center (USNWC)
 * Nantahala Racing Club (NRC)
