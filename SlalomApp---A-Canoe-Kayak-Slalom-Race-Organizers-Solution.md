@@ -45,6 +45,7 @@ This application is designed to simplify the Race Organizers and Volunteers job 
 Currently BETA release code is available here:
 
 ### Downloads 
+Send email paddle@tcgsport.com for current information.
 (links no longer exist due to Google pulling support for Google Code)
 
 ### Minimum Requirements
@@ -54,7 +55,8 @@ Currently BETA release code is available here:
 * Java 1.6 JVM or better
 > To check if Java is already installed, go to a command line and type 'java -version'. If you get a response and the version is at least 1.6, then you meet the java requirement. Otherwise you can download java from Oracle here Java version 6 Java Runtime Environment
 
-### Installation 
+### Installation
+Send email paddle@tcgsport.com for current information.
 (TBD - due to Google pulling support for Google Code)
 
 
