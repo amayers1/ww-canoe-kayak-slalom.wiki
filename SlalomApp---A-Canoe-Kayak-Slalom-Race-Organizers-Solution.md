@@ -117,6 +117,7 @@ Advanced Options are those used either for demo purposes or for top tier races. 
 
 ### Timing
 
+![](http://tcgsport.com/SlalomApp/screenImages/TimingScreen.png)
 http://tcay.com/SlalomApp/SlalomAppTimingScreen.png
 
 ### Screen shot from Timing Screen
